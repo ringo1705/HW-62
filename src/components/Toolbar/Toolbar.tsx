@@ -1,3 +1,5 @@
+import {NavLink} from "react-router-dom";
+
 const Toolbar = () => {
     return (
         <nav className="toolbar">
@@ -6,10 +8,26 @@ const Toolbar = () => {
             </div>
 
             <ul className="toolbar-menu">
-                <li>Home</li>
-                <li>About Me</li>
-                <li>Interests</li>
-                <li>Contact</li>
+                <li>
+                    <NavLink to="/">
+                        Home
+                    </NavLink>
+                </li>
+                <li>
+                    <NavLink to="/about-me">
+                        About Me
+                    </NavLink>
+                </li>
+                <li>
+                    <NavLink to="/interests">
+                        Interests
+                    </NavLink>
+                </li>
+                <li>
+                    <NavLink to="/contacts">
+                        Contact
+                    </NavLink>
+                </li>
             </ul>
         </nav>
     );
