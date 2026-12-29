@@ -1,11 +1,13 @@
+import SectionHeader from "../../components/SectionHeader.tsx";
+
 const AboutMe = () => {
     return (
         <div className="about-me">
-            <div className="section-header">
-                <span>Get to know me</span>
-                <h1>About Me</h1>
-                <p>My background, experience, and learning journey.</p>
-            </div>
+            <SectionHeader
+                subtitle="Get to know me"
+                title="About Me"
+                description="My background, experience, and learning journey."
+            />
 
             <div className="about-me-content">
                 <div className="about-me-image"></div>
