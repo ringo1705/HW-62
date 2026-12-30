@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import homeImage from "../../assets/home.jpg";
 
 const Home = () => {
     return (
@@ -14,6 +15,7 @@ const Home = () => {
             </div>
 
             <div className="home-image">
+                <img src={homeImage} alt="Workspace" />
             </div>
         </div>
     );

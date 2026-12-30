@@ -1,4 +1,5 @@
-import SectionHeader from "../../components/SectionHeader.tsx";
+import SectionHeader from "../../components/SectionHeader/SectionHeader.tsx";
+import aboutMeImage from "../../assets/about-me.jpg";
 
 const AboutMe = () => {
     return (
@@ -10,7 +11,9 @@ const AboutMe = () => {
             />
 
             <div className="about-me-content">
-                <div className="about-me-image"></div>
+                <div className="about-me-image">
+                    <img src={aboutMeImage} alt="Girl in front of the bush" />
+                </div>
 
                 <div className="about-me-text">
                     <h2>A Little About Me</h2>

@@ -1,5 +1,5 @@
 import { Mail, GitBranch, Send, type LucideIcon } from 'lucide-react';
-import SectionHeader from "../../components/SectionHeader.tsx";
+import SectionHeader from "../../components/SectionHeader/SectionHeader.tsx";
 
 interface ContactItem {
     title: string;
@@ -48,7 +48,7 @@ const Contact = () => {
                             <div className="contact-icon">
                                 <contact.icon size={28}/>
                             </div>
-                            <div className="contact-info">
+                            <div className="contact-info" key={contact.title}>
                                 <h2>{contact.title}</h2>
                                 <a href={contact.link}>
                                     {contact.value}

@@ -1,5 +1,5 @@
 import { CodeXml, Languages, MountainSnow, Headphones, type LucideIcon } from 'lucide-react';
-import SectionHeader from "../../components/SectionHeader.tsx";
+import SectionHeader from "../../components/SectionHeader/SectionHeader.tsx";
 
 interface Interest {
     title: string;
